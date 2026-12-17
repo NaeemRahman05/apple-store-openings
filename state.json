@@ -1,10 +1,21 @@
 {
   "consecutive_failures": 0,
   "jobs": {
+    "114438158@R068": {
+      "first_seen": "2026-12-16T21:42:32",
+      "missed": 0,
+      "posted": "Dec 17, 2026",
+      "stores": [
+        "Walt Whitman (Huntington Station)"
+      ],
+      "team": "Apple Retail",
+      "title": "US - Specialist",
+      "url": "https://jobs.apple.com/en-us/details/114438158/us-specialist"
+    },
     "114438158@R139": {
       "first_seen": "2026-12-16T17:23:00",
       "missed": 0,
-      "posted": "Dec 16, 2026",
+      "posted": "Dec 17, 2026",
       "stores": [
         "Smith Haven (Lake Grove)"
       ],
