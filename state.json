@@ -3,7 +3,7 @@
   "jobs": {
     "114438158@R060": {
       "first_seen": "2026-12-21T23:07:20",
-      "missed": 0,
+      "missed": 1,
       "posted": "Jan 01, 2027",
       "stores": [
         "Roosevelt Field (Garden City)"
@@ -15,7 +15,7 @@
     "114438158@R068": {
       "first_seen": "2026-12-16T21:42:32",
       "missed": 0,
-      "posted": "Jan 01, 2027",
+      "posted": "Jan 02, 2027",
       "stores": [
         "Walt Whitman (Huntington Station)"
       ],
